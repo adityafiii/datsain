@@ -1,0 +1,4 @@
+Untuk Normalisasi, data berupa dir data/data.xlsx lalu jalankan normalisasi.py
+Untuk training, hasil normalisasi dimasukkan ke dir training/data_training.xlsx lalu jalankan main.py
+untuk uji, cukup jalankan main.py
+untuk mengubah model training, hapus data pada folder model/
